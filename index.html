@@ -3,45 +3,64 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Yane Home Cleaning — reliable, eco-friendly house cleaning by vetted local pros. Book your spotless home in 60 seconds." />
+  <meta name="description" content="Professional 2-person cleaning teams at CA$35/hr per cleaner. Apartment cleans from CA$140, house cleans from CA$210. Serving Richmond Hill, Markham, North York and Scarborough." />
   <meta name="theme-color" content="#16302b" />
-  <title>Yane | House Cleaning That Feels Like a Fresh Start</title>
+  <title>Yane | House Cleaning in Richmond Hill, Markham, North York &amp; Scarborough</title>
+  <link rel="icon" type="image/png" href="assets/yane-logo.png" />
+  <link rel="apple-touch-icon" href="assets/yane-logo.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Top contact bar -->
+  <div class="contact-bar">
+    <div class="container contact-bar-inner">
+      <span class="contact-bar-label" data-i18n="contactbar.label">Questions? Call or text us:</span>
+      <div class="contact-bar-links">
+        <a href="tel:+14379895181">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>437-989-5181</span>
+        </a>
+        <a href="mailto:276938933zy@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6 8.5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>276938933zy@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </div>
 
   <!-- Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Yane home">
+      <a class="brand" href="#top" aria-label="Yane home" data-i18n-aria="brand.aria">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40" fill="none">
-            <rect width="40" height="40" rx="12" fill="#1f7a6c" />
-            <path d="M20 9l2.3 6.7L29 18l-6.7 2.3L20 27l-2.3-6.7L11 18l6.7-2.3L20 9z" fill="#fff" />
-            <circle cx="29.5" cy="10.5" r="2" fill="#f2b880" />
-            <circle cx="11" cy="28" r="1.5" fill="#f2b880" />
-          </svg>
+          <img src="assets/yane-logo.png" alt="" width="46" height="46" />
         </span>
         <span class="brand-text">
           <strong>Yane</strong>
-          <small>HOME CLEANING CO.</small>
+          <small data-i18n="brand.sub">HOME CLEANING CO.</small>
         </span>
       </a>
 
-      <nav class="nav" id="mainNav" aria-label="Main navigation">
-        <a href="#services">Services</a>
-        <a href="#why">Why Us</a>
-        <a href="#how">How It Works</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
-        <a class="btn btn-primary nav-cta" href="#book">Get a Free Quote</a>
+      <nav class="nav" id="mainNav" aria-label="Main navigation" data-i18n-aria="nav.aria">
+        <a href="#packages"><span data-i18n="nav.packages">Packages</span></a>
+        <a href="#why"><span data-i18n="nav.why">Why Us</span></a>
+        <a href="#how"><span data-i18n="nav.how">How It Works</span></a>
+        <a href="#areas"><span data-i18n="nav.areas">Areas</span></a>
+        <a href="#faq"><span data-i18n="nav.faq">FAQ</span></a>
+        <a class="btn btn-primary nav-cta" href="#book"><span data-i18n="nav.cta">Get a Free Quote</span></a>
       </nav>
 
-      <a class="header-phone" href="tel:+14373627883">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="lang.aria">
+        <svg class="lang-globe" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.3 4 5.4 4 9s-1.4 6.7-4 9c-2.6-2.3-4-5.4-4-9s1.4-6.7 4-9z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button class="lang-btn" type="button" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+
+      <a class="header-phone" href="tel:+14379895181">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>(437) 362-7883</span>
+        <span>437-989-5181</span>
       </a>
 
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
@@ -56,75 +75,62 @@
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <div class="eyebrow-pill">
-            <span class="stars" aria-label="5 stars">★★★★★</span>
-            <span>4.9/5 from 2,400+ happy homes</span>
+            <span class="stars" aria-label="5 out of 5 stars" data-i18n-aria="rev.stars">★★★★★</span>
+            <span data-i18n="hero.rating">4.9/5 from 2,400+ happy homes</span>
           </div>
-          <h1>Come home to a <em>spotless</em> space.</h1>
-          <p class="hero-lead">
-            Life is busy. Cleaning shouldn't be. Yane sends vetted, detail-obsessed local pros to make your home shine — on your schedule, with eco-safe products.
-          </p>
+          <h1 data-i18n="hero.title">Come home to a <em>spotless</em> space.</h1>
+          <p class="hero-lead" data-i18n="hero.lead">Life is busy. Cleaning shouldn't be. Yane sends a 2-person team of vetted, detail-obsessed local pros — at CA$35/hour per cleaner, with every supply included.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="#book">Book Your Clean <span aria-hidden="true">→</span></a>
-            <a class="btn btn-outline btn-lg" href="#services">Explore Services</a>
+            <a class="btn btn-primary btn-lg" href="#book"><span data-i18n="hero.cta1">Book Your Clean</span> <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline btn-lg" href="#packages" data-i18n="hero.cta2">Explore Packages</a>
+          </div>
+          <div class="hero-contact">
+            <a class="hero-contact-item" href="tel:+14379895181">
+              <span class="hc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="hc-text"><small data-i18n="hero.callLabel">Call or text</small><strong>437-989-5181</strong></span>
+            </a>
+            <a class="hero-contact-item" href="mailto:276938933zy@gmail.com">
+              <span class="hc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4.5" width="19" height="15" rx="3" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6 8.5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="hc-text"><small data-i18n="hero.emailLabel">Email us</small><strong>276938933zy@gmail.com</strong></span>
+            </a>
           </div>
           <ul class="trust-list">
-            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Bonded &amp; insured</li>
-            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Kid &amp; pet safe</li>
-            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> 100% happiness guarantee</li>
+            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> <span data-i18n="hero.trust1">Bonded &amp; insured</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> <span data-i18n="hero.trust2">Kid &amp; pet safe</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> <span data-i18n="hero.trust3">100% happiness guarantee</span></li>
           </ul>
+          <div class="hero-areas">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
+            <span data-i18n="hero.areas">Serving Richmond Hill · Markham · North York · Scarborough</span>
+          </div>
         </div>
 
-        <div class="hero-visual reveal" aria-label="Illustration of a freshly cleaned sunlit living room">
+        <div class="hero-visual reveal">
           <div class="scene-card">
-            <svg class="room-art" viewBox="0 0 560 470" role="img" aria-label="Bright, tidy living room with sunlight, plants and sparkles">
+            <svg class="room-art" viewBox="0 0 560 470" role="img" aria-label="Illustration of a freshly cleaned sunlit living room" data-i18n-aria="hero.artAlt">
               <defs>
-                <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#fdfaf3" />
-                  <stop offset="1" stop-color="#f1ece0" />
-                </linearGradient>
-                <linearGradient id="windowSky" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#bfe4e2" />
-                  <stop offset="1" stop-color="#eaf7f1" />
-                </linearGradient>
-                <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#d9b894" />
-                  <stop offset="1" stop-color="#c89f77" />
-                </linearGradient>
-                <linearGradient id="sofa" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#86b7aa" />
-                  <stop offset="1" stop-color="#62998b" />
-                </linearGradient>
-                <linearGradient id="sunbeam" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#fff6d8" stop-opacity=".75" />
-                  <stop offset="1" stop-color="#fff6d8" stop-opacity="0" />
-                </linearGradient>
+                <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfaf3" /><stop offset="1" stop-color="#f1ece0" /></linearGradient>
+                <linearGradient id="windowSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe4e2" /><stop offset="1" stop-color="#eaf7f1" /></linearGradient>
+                <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b894" /><stop offset="1" stop-color="#c89f77" /></linearGradient>
+                <linearGradient id="sofa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86b7aa" /><stop offset="1" stop-color="#62998b" /></linearGradient>
+                <linearGradient id="sunbeam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d8" stop-opacity=".75" /><stop offset="1" stop-color="#fff6d8" stop-opacity="0" /></linearGradient>
               </defs>
-
-              <!-- Room shell -->
               <rect width="560" height="470" rx="28" fill="url(#wall)" />
               <path d="M0 330h560v140H0z" fill="url(#floor)" />
               <path d="M0 330h560" stroke="#b8936c" stroke-width="3" />
               <path d="M85 330L20 470M225 330l-25 140M365 330l25 140M495 330l65 140" stroke="#b8936c" stroke-opacity=".35" stroke-width="2" />
-
-              <!-- Window -->
               <rect x="300" y="52" width="190" height="200" rx="12" fill="#fff" stroke="#e2dccd" stroke-width="6" />
               <rect x="312" y="64" width="166" height="176" rx="6" fill="url(#windowSky)" />
               <circle cx="432" cy="108" r="22" fill="#ffe3a3" />
               <path d="M312 220c28-26 52-26 78-6 26-30 56-28 88-4v30H312z" fill="#a7d3c2" opacity=".75" />
               <path d="M395 64v176M312 152h166" stroke="#fff" stroke-width="7" />
               <path d="M312 264l-90 206h265l-110-206z" fill="url(#sunbeam)" />
-
-              <!-- Wall frame -->
               <rect x="62" y="76" width="112" height="132" rx="8" fill="#fff" stroke="#e2dccd" stroke-width="6" />
               <rect x="76" y="90" width="84" height="104" rx="3" fill="#e7f1ea" />
               <path d="M96 158c8-30 26-46 44-48-4 28-18 50-44 48z" fill="#77ad9b" />
               <path d="M100 174c18-16 36-20 48-16-10 16-26 24-48 16z" fill="#a7cdb8" />
-
-              <!-- Rug -->
               <ellipse cx="270" cy="415" rx="205" ry="42" fill="#efe6d5" />
               <ellipse cx="270" cy="415" rx="175" ry="30" fill="#f8f2e7" />
-
-              <!-- Sofa -->
               <rect x="96" y="232" width="250" height="106" rx="22" fill="url(#sofa)" />
               <rect x="110" y="212" width="222" height="72" rx="18" fill="#95c3b6" />
               <rect x="102" y="262" width="238" height="72" rx="18" fill="#74ab9d" />
@@ -134,16 +140,12 @@
               <rect x="266" y="216" width="54" height="44" rx="12" fill="#f6dcc3" />
               <rect x="114" y="330" width="12" height="28" rx="4" fill="#8c6a4a" />
               <rect x="316" y="330" width="12" height="28" rx="4" fill="#8c6a4a" />
-
-              <!-- Coffee table -->
               <rect x="164" y="356" width="150" height="14" rx="7" fill="#a97c55" />
               <rect x="180" y="370" width="10" height="32" rx="4" fill="#8c6544" />
               <rect x="288" y="370" width="10" height="32" rx="4" fill="#8c6544" />
               <ellipse cx="238" cy="352" rx="18" ry="5" fill="#fff" />
               <path d="M232 334h12v16a6 6 0 0 1-12 0z" fill="#e7f1ea" />
               <path d="M238 334c-6-8-2-16 4-18-1 8-1 13-4 18z" fill="#4e8f77" />
-
-              <!-- Plant -->
               <path d="M470 300h44l-6 62h-32z" fill="#e6a97b" />
               <rect x="466" y="294" width="52" height="12" rx="5" fill="#f0bc93" />
               <path d="M492 294V200" stroke="#4e8f77" stroke-width="5" stroke-linecap="round" />
@@ -151,8 +153,6 @@
               <path d="M492 244c28-10 38-32 34-50-24 8-36 26-34 50z" fill="#6aa88e" />
               <path d="M492 214c-22-12-26-34-20-50 20 10 26 30 20 50z" fill="#6aa88e" />
               <path d="M492 202c18-14 20-34 14-48-16 10-20 28-14 48z" fill="#4e8f77" />
-
-              <!-- Sparkles -->
               <g class="sparkles" fill="#f2b880">
                 <path d="M148 130l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" />
                 <path d="M402 300l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" />
@@ -165,11 +165,11 @@
 
             <div class="floating-card card-rating">
               <span class="fc-icon">★</span>
-              <div><strong>4.9 / 5</strong><small>2,400+ Google reviews</small></div>
+              <div><strong>4.9 / 5</strong><small data-i18n="hero.rsub">2,400+ Google reviews</small></div>
             </div>
             <div class="floating-card card-availability">
               <span class="pulse-dot" aria-hidden="true"></span>
-              <div><strong>Next opening</strong><small>Tomorrow, 9:00 AM</small></div>
+              <div><strong data-i18n="hero.otitle">Next opening</strong><small data-i18n="hero.osub">Tomorrow, 9:00 AM</small></div>
             </div>
           </div>
         </div>
@@ -178,91 +178,112 @@
       <!-- Proof strip -->
       <div class="container">
         <div class="proof-strip reveal">
-          <div><strong>2,400+</strong><span>Homes freshened</span></div>
-          <div><strong>4.9★</strong><span>Average rating</span></div>
-          <div><strong>100%</strong><span>Satisfaction promise</span></div>
-          <div><strong>48 hrs</strong><span>Typical booking window</span></div>
+          <div><strong>2,400+</strong><span data-i18n="proof.homes">Homes freshened</span></div>
+          <div><strong>4.9★</strong><span data-i18n="proof.rating">Average rating</span></div>
+          <div><strong>100%</strong><span data-i18n="proof.satisfaction">Satisfaction promise</span></div>
+          <div><strong>2</strong><span data-i18n="proof.cleaners">Cleaners on every visit</span></div>
         </div>
       </div>
     </section>
 
-    <!-- Services -->
-    <section class="section" id="services">
+    <!-- Packages -->
+    <section class="section" id="packages">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">OUR SERVICES</span>
-          <h2>A cleaner home for every kind of busy.</h2>
-          <p>Choose a one-time refresh or a recurring plan. Every visit follows a detailed checklist and ends with a walkthrough you can trust.</p>
+          <span class="section-eyebrow" data-i18n="pkg.eyebrow">OUR PACKAGES</span>
+          <h2 data-i18n="pkg.title">Two simple packages. One honest rate.</h2>
+          <p data-i18n="pkg.lead">Every visit includes a 2-person team at CA$35 per cleaner per hour, with all supplies and equipment included. There is no 1-hour option — Apartment starts at 2 hours and House starts at 3 hours.</p>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="package-facts reveal">
+          <span class="package-fact" data-i18n="pkg.fact1">2 cleaners every visit</span>
+          <span class="package-fact" data-i18n="pkg.fact2">CA$35/hr per cleaner</span>
+          <span class="package-fact" data-i18n="pkg.fact3">All supplies included</span>
+          <span class="package-fact" data-i18n="pkg.fact4">No 1-hour bookings</span>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card reveal">
+            <div class="package-badges">
+              <span class="package-pill" data-i18n="apt.tag">2-HOUR MINIMUM</span>
             </div>
-            <h3>Regular Home Cleaning</h3>
-            <p>Weekly, bi-weekly, or monthly upkeep that keeps dust, grime, and clutter from ever getting ahead of you.</p>
-            <ul class="mini-list">
-              <li>Kitchen counters, sink &amp; appliances</li>
-              <li>Bathrooms, mirrors &amp; fixtures</li>
-              <li>Dusting, vacuuming &amp; mopping</li>
+            <div class="package-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 21V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11h3a2 2 0 0 1 2 2v8M2 21h20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 8h3M8 12h3M8 16h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </div>
+            <h3 data-i18n="apt.title">Apartment Cleaning</h3>
+            <p class="package-desc" data-i18n="apt.desc">For condos, studios and apartments. A 2-person team resets your kitchen, bathroom and living space in a 2-hour minimum visit.</p>
+            <div class="package-price-row">
+              <strong>CA$140</strong>
+              <span data-i18n="apt.unit">total · 2 hrs minimum</span>
+            </div>
+            <p class="package-rate" data-i18n="apt.rate">CA$35/hr per cleaner × 2 cleaners × 2 hrs</p>
+            <ul class="package-features">
+              <li data-i18n="apt.f1">Kitchen counters, sink &amp; stovetop exterior</li>
+              <li data-i18n="apt.f2">Bathroom: toilet, tub, sink &amp; mirror</li>
+              <li data-i18n="apt.f3">Dusting, vacuuming &amp; mopping</li>
+              <li data-i18n="apt.f4">Tidying &amp; bed making</li>
             </ul>
-            <div class="service-foot">
-              <span class="price"><strong>$40</strong> / hour<small>Typical visit: 2–3 hrs</small></span>
-              <a class="text-link" href="#book" data-service="Regular Home Cleaning">Book this →</a>
-            </div>
+            <p class="package-extra" data-i18n="apt.extra">Need more time? Add CA$70/hr (2 cleaners). No 1-hour bookings.</p>
+            <a class="btn btn-outline btn-block" href="#book" data-service="Apartment Cleaning"><span data-i18n="apt.cta">Book Apartment Package</span></a>
           </article>
 
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <article class="package-card package-featured reveal">
+            <div class="package-badges">
+              <span class="package-pill" data-i18n="house.tag">3-HOUR MINIMUM</span>
+              <span class="package-pill popular" data-i18n="house.popular">MOST BOOKED</span>
             </div>
-            <h3>Deep Cleaning</h3>
-            <p>A top-to-bottom reset for baseboards, grout, behind appliances, and all those corners routine cleans miss.</p>
-            <ul class="mini-list">
-              <li>Grout, tile &amp; build-up removal</li>
-              <li>Inside oven, fridge &amp; cabinets</li>
-              <li>Baseboards, vents &amp; light fixtures</li>
+            <div class="package-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 11l9-7 9 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 20v-6h5v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 data-i18n="house.title">House Cleaning</h3>
+            <p class="package-desc" data-i18n="house.desc">For houses and larger homes. Three hours with a 2-person team covers every room with time left for the details.</p>
+            <div class="package-price-row">
+              <strong>CA$210</strong>
+              <span data-i18n="house.unit">total · 3 hrs minimum</span>
+            </div>
+            <p class="package-rate" data-i18n="house.rate">CA$35/hr per cleaner × 2 cleaners × 3 hrs</p>
+            <ul class="package-features">
+              <li data-i18n="house.f1">Everything in the Apartment package</li>
+              <li data-i18n="house.f2">Baseboards, vents &amp; door frames</li>
+              <li data-i18n="house.f3">Inside microwave &amp; stovetop</li>
+              <li data-i18n="house.f4">Window sills &amp; interior glass</li>
+              <li data-i18n="house.f5">All supplies &amp; equipment included</li>
             </ul>
-            <div class="service-foot">
-              <span class="price"><strong>$40</strong> / hour<small>Typical visit: 4–6 hrs</small></span>
-              <a class="text-link" href="#book" data-service="Deep Cleaning">Book this →</a>
-            </div>
+            <p class="package-extra" data-i18n="house.extra">Need more time? Add CA$70/hr (2 cleaners). Parking not included.</p>
+            <a class="btn btn-primary btn-block" href="#book" data-service="House Cleaning"><span data-i18n="house.cta">Book House Package</span></a>
           </article>
+        </div>
 
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M3 11l9-7 9 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 20v-6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Move-In / Move-Out</h3>
-            <p>Hand over the keys with confidence. We make empty homes inspection-ready and new homes move-in ready.</p>
-            <ul class="mini-list">
-              <li>Empty cupboards, closets &amp; drawers</li>
-              <li>Full bathroom &amp; kitchen sanitization</li>
-              <li>Windows, tracks &amp; door frames</li>
-            </ul>
-            <div class="service-foot">
-              <span class="price"><strong>$40</strong> / hour<small>Typical visit: 5–8 hrs</small></span>
-              <a class="text-link" href="#book" data-service="Move-In / Move-Out">Book this →</a>
-            </div>
-          </article>
+        <p class="pkg-note reveal" data-i18n="pkg.note">Extra time is billed in 30-minute steps at CA$35 per cleaner per hour. Final time and price are always confirmed before your booking.</p>
+      </div>
+    </section>
 
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21c5-3 8-7.2 8-12a8 8 0 0 0-16 0c0 4.8 3 9 8 12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 21V9m0 6l4-4m-4 2l-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <!-- Loyalty offer -->
+    <section class="offer" id="offer" aria-labelledby="offerTitle">
+      <div class="container">
+        <div class="offer-card reveal">
+          <div class="offer-copy">
+            <span class="section-eyebrow eyebrow-light" data-i18n="offer.eyebrow">LOYALTY REWARD</span>
+            <h2 id="offerTitle" data-i18n="offer.title">Book 3 cleans. Get 5% off every clean after.</h2>
+            <p data-i18n="offer.lead">From your 4th booking onward, every clean is automatically 5% off — you pay 95% of the regular price. No code, no membership fee.</p>
+          </div>
+          <div class="offer-examples">
+            <div class="offer-example">
+              <div>
+                <span class="offer-plan" data-i18n="offer.ex1label">Apartment package</span>
+                <small><span class="old">CA$140</span> <span data-i18n="offer.save1">save CA$7 · pay 95%</span></small>
+              </div>
+              <strong>CA$133</strong>
             </div>
-            <h3>Eco-Friendly Care</h3>
-            <p>Plant-based, biodegradable formulas with zero harsh fumes. Gentle on little ones, pets, and sensitive surfaces.</p>
-            <ul class="mini-list">
-              <li>Non-toxic, fragrance-free options</li>
-              <li>Microfiber &amp; HEPA tools</li>
-              <li>Allergen-focused dust reduction</li>
-            </ul>
-            <div class="service-foot">
-              <span class="price"><strong>$40</strong> / hour<small>Typical visit: 2–3 hrs</small></span>
-              <a class="text-link" href="#book" data-service="Eco-Friendly Care">Book this →</a>
+            <div class="offer-example">
+              <div>
+                <span class="offer-plan" data-i18n="offer.ex2label">House package</span>
+                <small><span class="old">CA$210</span> <span data-i18n="offer.save2">save CA$10.50 · pay 95%</span></small>
+              </div>
+              <strong>CA$199.50</strong>
             </div>
-          </article>
+            <p class="offer-note" data-i18n="offer.note">Discount applies after your 3rd completed booking. Tick the loyalty box in the estimator below to preview your price.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -272,44 +293,44 @@
       <div class="container why-grid">
         <div class="why-visual reveal">
           <div class="promise-card">
-            <span class="promise-badge">THE Yane PROMISE</span>
-            <h3>Spotless, or we come back free.</h3>
-            <p>If anything isn't right, tell us within 24 hours and we'll re-clean it at no charge. No forms, no fuss.</p>
+            <span class="promise-badge" data-i18n="promise.badge">THE YANE PROMISE</span>
+            <h3 data-i18n="promise.title">Spotless, or we come back free.</h3>
+            <p data-i18n="promise.text">If anything isn't right, tell us within 24 hours and we'll re-clean it at no extra charge. No forms, no fuss.</p>
             <div class="checklist">
-              <div><span class="check-dot">✓</span> 50-point room-by-room checklist</div>
-              <div><span class="check-dot">✓</span> Background-checked, trained employees</div>
-              <div><span class="check-dot">✓</span> Same cleaner on recurring visits</div>
-              <div><span class="check-dot">✓</span> We bring all supplies &amp; equipment</div>
+              <div><span class="check-dot">✓</span> <span data-i18n="promise.c1">Room-by-room checklist on every visit</span></div>
+              <div><span class="check-dot">✓</span> <span data-i18n="promise.c2">Background-checked, trained cleaners</span></div>
+              <div><span class="check-dot">✓</span> <span data-i18n="promise.c3">2-person team — no solo rush jobs</span></div>
+              <div><span class="check-dot">✓</span> <span data-i18n="promise.c4">We bring all supplies &amp; equipment</span></div>
             </div>
             <div class="promise-footer">
-              <span class="avatar-stack" aria-hidden="true"><i>AM</i><i>JR</i><i>SK</i><i>+2400</i></span>
-              <span>Loved by families across the city</span>
+              <span class="avatar-stack" aria-hidden="true"><i>AM</i><i>JR</i><i>SK</i><i>+2k</i></span>
+              <span data-i18n="promise.footer">Trusted by families across York Region &amp; Toronto</span>
             </div>
           </div>
         </div>
         <div class="why-copy reveal">
-          <span class="section-eyebrow">WHY HOMEOWNERS CHOOSE US</span>
-          <h2>Cleaning done right, every single time.</h2>
-          <p class="lead">We're not a gig-app marketplace. Our cleaners are W-2 team members, trained in our methods and proud of their work — so you get consistency you can count on.</p>
+          <span class="section-eyebrow" data-i18n="why.eyebrow">WHY HOMEOWNERS CHOOSE US</span>
+          <h2 data-i18n="why.title">Cleaning done right, every single time.</h2>
+          <p class="lead" data-i18n="why.lead">Yane isn't a gig marketplace. Our cleaners are trained team members, paid fairly and proud of their work — so you get the same consistent standard on every visit.</p>
           <div class="benefits">
             <div class="benefit">
               <span class="benefit-num">01</span>
-              <div><h4>Vetted &amp; insured professionals</h4><p>Every team member passes a background check and carries full liability coverage.</p></div>
+              <div><h4 data-i18n="why.b1t">Vetted 2-person teams</h4><p data-i18n="why.b1d">Every visit is handled by two trained, background-checked cleaners and backed by full liability insurance.</p></div>
             </div>
             <div class="benefit">
               <span class="benefit-num">02</span>
-              <div><h4>Transparent, flat pricing</h4><p>Get an upfront quote before we start. No surprise fees, no awkward tipping pressure.</p></div>
+              <div><h4 data-i18n="why.b2t">Transparent hourly pricing</h4><p data-i18n="why.b2d">CA$35 per cleaner per hour, with a 2-hour apartment minimum or 3-hour house minimum. Extra time is quoted before we start.</p></div>
             </div>
             <div class="benefit">
               <span class="benefit-num">03</span>
-              <div><h4>Built around your schedule</h4><p>Morning, evening, or weekend slots — reschedule or skip anytime, free of charge.</p></div>
+              <div><h4 data-i18n="why.b3t">Built around your schedule</h4><p data-i18n="why.b3d">Morning, evening or weekend slots — reschedule or cancel free of charge up to 24 hours ahead.</p></div>
             </div>
             <div class="benefit">
               <span class="benefit-num">04</span>
-              <div><h4>Green without the compromise</h4><p>Effective, hospital-grade plant-based products that leave a fresh scent, not a chemical one.</p></div>
+              <div><h4 data-i18n="why.b4t">Green without the compromise</h4><p data-i18n="why.b4d">Plant-based, low-fume products that are tough on grime and gentle on kids and pets.</p></div>
             </div>
           </div>
-          <a class="btn btn-primary" href="#book">Meet your cleaning team →</a>
+          <a class="btn btn-primary" href="#book"><span data-i18n="why.cta">Get your free quote</span> <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -318,90 +339,59 @@
     <section class="section" id="how">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">HOW IT WORKS</span>
-          <h2>From booked to spotless in three easy steps.</h2>
+          <span class="section-eyebrow" data-i18n="how.eyebrow">HOW IT WORKS</span>
+          <h2 data-i18n="how.title">From booked to spotless in three easy steps.</h2>
         </div>
         <div class="steps-grid">
           <div class="step reveal">
             <span class="step-num">1</span>
-            <h3>Tell us about your home</h3>
-            <p>Share your size, preferred service, and any special notes in under a minute.</p>
+            <h3 data-i18n="how.s1t">Pick your package &amp; area</h3>
+            <p data-i18n="how.s1d">Choose Apartment (2 hrs min.) or House (3 hrs min.), and tell us whether you're in Richmond Hill, Markham, North York or Scarborough.</p>
           </div>
           <div class="step reveal">
             <span class="step-num">2</span>
-            <h3>Pick a time that works</h3>
-            <p>Choose a slot from our live calendar and get an instant, fixed-price quote.</p>
+            <h3 data-i18n="how.s2t">Get a clear quote &amp; time</h3>
+            <p data-i18n="how.s2d">We confirm your start time, estimated hours and total price — including parking notes for house visits.</p>
           </div>
           <div class="step reveal">
             <span class="step-num">3</span>
-            <h3>Enjoy your fresh start</h3>
-            <p>We handle everything, send a completion text, and leave your space sparkling.</p>
+            <h3 data-i18n="how.s3t">Enjoy your fresh start</h3>
+            <p data-i18n="how.s3d">Two cleaners arrive with everything needed, follow our room-by-room checklist and leave your home sparkling.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Pricing -->
-    <section class="section section-tint" id="pricing">
+    <!-- Service areas -->
+    <section class="section section-tint" id="areas">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">SIMPLE PRICING</span>
-          <h2>One honest rate: $40 per hour.</h2>
-          <p>Flat hourly pricing on every service. No hidden extras, supplies included, and you only pay for the time we clean.</p>
+          <span class="section-eyebrow" data-i18n="areas.eyebrow">SERVICE AREAS</span>
+          <h2 data-i18n="areas.title">Cleaning homes across York Region &amp; Toronto's east end.</h2>
+          <p data-i18n="areas.lead">We currently serve four communities. Not sure if you're covered? Call or email us and we'll confirm.</p>
         </div>
-        <div class="pricing-grid">
-          <article class="plan-card reveal">
-            <div class="plan-top">
-              <h3>Essential</h3>
-              <p>Great for regular upkeep</p>
-              <div class="plan-price"><strong>$40</strong><span>/ hour</span></div>
-              <p class="plan-min">2-hour minimum · $80 per visit</p>
-            </div>
-            <ul class="plan-features">
-              <li>Kitchen &amp; bathrooms</li>
-              <li>Dusting, vacuuming &amp; mopping</li>
-              <li>Making beds &amp; tidying</li>
-              <li>All supplies included</li>
-            </ul>
-            <a class="btn btn-outline btn-block" href="#book" data-service="Essential">Choose Essential</a>
-          </article>
-
-          <article class="plan-card plan-featured reveal">
-            <span class="popular-tag">MOST POPULAR</span>
-            <div class="plan-top">
-              <h3>Signature</h3>
-              <p>Our deepest everyday clean</p>
-              <div class="plan-price"><strong>$40</strong><span>/ hour</span></div>
-              <p class="plan-min">3-hour minimum · $120 per visit</p>
-            </div>
-            <ul class="plan-features">
-              <li>Everything in Essential</li>
-              <li>Baseboards, vents &amp; door frames</li>
-              <li>Inside microwave &amp; stovetop</li>
-              <li>Window sills &amp; interior glass</li>
-              <li>Priority scheduling</li>
-            </ul>
-            <a class="btn btn-primary btn-block" href="#book" data-service="Signature">Choose Signature</a>
-          </article>
-
-          <article class="plan-card reveal">
-            <div class="plan-top">
-              <h3>Deep Reset</h3>
-              <p>For a total home refresh</p>
-              <div class="plan-price"><strong>$40</strong><span>/ hour</span></div>
-              <p class="plan-min">5-hour minimum · $200 per visit</p>
-            </div>
-            <ul class="plan-features">
-              <li>Everything in Signature</li>
-              <li>Inside oven &amp; refrigerator</li>
-              <li>Grout scrubbing &amp; descaling</li>
-              <li>Inside cabinets &amp; closets</li>
-              <li>Move-in / move-out ready</li>
-            </ul>
-            <a class="btn btn-outline btn-block" href="#book" data-service="Deep Reset">Choose Deep Reset</a>
-          </article>
+        <div class="areas-grid">
+          <div class="area-card reveal">
+            <span class="area-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg></span>
+            <h3 data-i18n="area.rh">Richmond Hill</h3>
+            <p data-i18n="area.rhSub">York Region</p>
+          </div>
+          <div class="area-card reveal">
+            <span class="area-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg></span>
+            <h3 data-i18n="area.mk">Markham</h3>
+            <p data-i18n="area.mkSub">York Region</p>
+          </div>
+          <div class="area-card reveal">
+            <span class="area-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg></span>
+            <h3 data-i18n="area.ny">North York</h3>
+            <p data-i18n="area.nySub">Toronto</p>
+          </div>
+          <div class="area-card reveal">
+            <span class="area-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg></span>
+            <h3 data-i18n="area.sc">Scarborough</h3>
+            <p data-i18n="area.scSub">Toronto</p>
+          </div>
         </div>
-        <p class="pricing-note reveal">Every plan is billed at $40 per hour, supplies included. <a href="#book">Use the instant estimator below</a> to see your estimated time and price.</p>
       </div>
     </section>
 
@@ -409,36 +399,36 @@
     <section class="section" id="reviews">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">REAL HOMES, REAL REVIEWS</span>
-          <h2>2,400+ five-star fresh starts.</h2>
-          <p>Don't just take our word for it — here's what our neighbors say.</p>
+          <span class="section-eyebrow" data-i18n="rev.eyebrow">REAL HOMES, REAL REVIEWS</span>
+          <h2 data-i18n="rev.title">2,400+ five-star fresh starts.</h2>
+          <p data-i18n="rev.lead">Here's what neighbours across our service areas say.</p>
         </div>
         <div class="reviews-grid">
           <figure class="review-card reveal">
-            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>“I came home after a two-week vacation and honestly thought I'd walked into a model home. Every baseboard, every corner — spotless. Maria is a gem.”</blockquote>
+            <div class="review-stars" aria-label="5 out of 5 stars" data-i18n-aria="rev.stars">★★★★★</div>
+            <blockquote data-i18n="rev.r1q">“I came home after a two-week trip and honestly thought I'd walked into a model home. Every baseboard, every corner — spotless. Worth every dollar.”</blockquote>
             <figcaption>
               <span class="review-avatar">JL</span>
-              <span><strong>Jenna L.</strong><small>Maple Grove · Bi-weekly Signature</small></span>
-              <span class="verified" title="Verified customer">✓ Verified</span>
+              <span><strong>Jenna L.</strong><small data-i18n="rev.r1m">Richmond Hill · House package</small></span>
+              <span class="verified" data-i18n="rev.verified">✓ Verified</span>
             </figcaption>
           </figure>
           <figure class="review-card reveal">
-            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>“Booking took two minutes, the price was exactly what they quoted, and our golden retriever's fur is finally gone from under the couch. We're customers for life.”</blockquote>
+            <div class="review-stars" aria-label="5 out of 5 stars" data-i18n-aria="rev.stars">★★★★★</div>
+            <blockquote data-i18n="rev.r2q">“Booking took two minutes, the price was exactly what they quoted, and our golden retriever's fur is finally gone from under the couch. We're customers for life.”</blockquote>
             <figcaption>
               <span class="review-avatar">DK</span>
-              <span><strong>David K.</strong><small>Riverside · Weekly Essential</small></span>
-              <span class="verified" title="Verified customer">✓ Verified</span>
+              <span><strong>David K.</strong><small data-i18n="rev.r2m">Markham · Apartment package</small></span>
+              <span class="verified" data-i18n="rev.verified">✓ Verified</span>
             </figcaption>
           </figure>
           <figure class="review-card reveal">
-            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>“We used the move-out clean and got our full deposit back with a note from the landlord praising the condition. Worth every single penny.”</blockquote>
+            <div class="review-stars" aria-label="5 out of 5 stars" data-i18n-aria="rev.stars">★★★★★</div>
+            <blockquote data-i18n="rev.r3q">“Our apartment hasn't looked this good since the day we moved in. The two cleaners were on time, friendly and didn't miss a thing.”</blockquote>
             <figcaption>
               <span class="review-avatar">SP</span>
-              <span><strong>Priya S.</strong><small>Oakwood · Move-Out Clean</small></span>
-              <span class="verified" title="Verified customer">✓ Verified</span>
+              <span><strong>Priya S.</strong><small data-i18n="rev.r3m">North York · Apartment package</small></span>
+              <span class="verified" data-i18n="rev.verified">✓ Verified</span>
             </figcaption>
           </figure>
         </div>
@@ -449,52 +439,59 @@
     <section class="section section-tint" id="faq">
       <div class="container faq-grid">
         <div class="faq-intro reveal">
-          <span class="section-eyebrow">GOOD TO KNOW</span>
-          <h2>Questions? We've got answers.</h2>
-          <p>Still curious? Call us at <a href="tel:+14373627883">(437) 362-7883</a> — a real person picks up, 7 days a week.</p>
+          <span class="section-eyebrow" data-i18n="faq.eyebrow">GOOD TO KNOW</span>
+          <h2 data-i18n="faq.title">Questions? We've got answers.</h2>
+          <p data-i18n="faq.intro">Still curious? Call <a href="tel:+14379895181">437-989-5181</a> or email <a href="mailto:276938933zy@gmail.com">276938933zy@gmail.com</a> — we reply 7 days a week.</p>
         </div>
         <div class="faq-list reveal">
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              Do I need to be home during the cleaning?
+              <span data-i18n="faq.q1">Which areas do you serve?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
-            <div class="faq-answer"><p>Not at all. Many clients give us a key code or arrange entry with their concierge. Our team is bonded, insured, and background-checked, and we send a text when we arrive and when we finish.</p></div>
+            <div class="faq-answer"><p data-i18n="faq.a1">We currently serve Richmond Hill, Markham, North York and Scarborough. If you're nearby but not sure whether you're covered, contact us and we'll let you know.</p></div>
           </div>
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              What's included in every visit?
+              <span data-i18n="faq.q2">How is the price calculated?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
-            <div class="faq-answer"><p>Every clean covers kitchen counters and exteriors of appliances, bathrooms (toilets, tubs, sinks, mirrors), dusting of all reachable surfaces, vacuuming, mopping, trash removal, and bed making. Deep and Signature plans add detailed extras.</p></div>
+            <div class="faq-answer"><p data-i18n="faq.a2">We charge CA$35 per cleaner per hour, with two cleaners on every visit — that's CA$70 per hour for the team. The Apartment package starts at 2 hours (CA$140) and the House package starts at 3 hours (CA$210). Extra time is quoted before we begin.</p></div>
           </div>
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              Do you bring your own supplies and equipment?
+              <span data-i18n="faq.q3">Can I book just 1 hour?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
-            <div class="faq-answer"><p>Yes! Our pros arrive with everything needed, including HEPA-filter vacuums, microfiber cloths, and eco-friendly cleaners. Prefer we use your products or equipment? Just note it when booking.</p></div>
+            <div class="faq-answer"><p data-i18n="faq.a3">No — there is no 1-hour option. Apartment cleans have a 2-hour minimum and house cleans have a 3-hour minimum, so the team has enough time to do the job properly.</p></div>
           </div>
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              Can I reschedule or cancel?
+              <span data-i18n="faq.q4">Is parking included?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
-            <div class="faq-answer"><p>Absolutely. Reschedule or cancel free of charge up to 24 hours before your appointment, right from your confirmation link or by giving us a call.</p></div>
+            <div class="faq-answer"><p data-i18n="faq.a4">Parking is not included with the House package. Please provide free on-site parking, or parking fees will be added to your invoice. For apartments, let us know the visitor parking situation in your booking notes.</p></div>
           </div>
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              Are your products safe for kids and pets?
+              <span data-i18n="faq.q5">How does the 5% loyalty discount work?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
-            <div class="faq-answer"><p>Our standard formula is plant-based, phosphate-free, and low-VOC. We also offer a completely fragrance-free, hypoallergenic option for households with sensitivities — just mention it in your booking notes.</p></div>
+            <div class="faq-answer"><p data-i18n="faq.a5">After you've completed 3 bookings, every booking from the 4th onward is automatically 5% off — you pay 95% of the regular price. Apartment drops from CA$140 to CA$133 and House from CA$210 to CA$199.50.</p></div>
           </div>
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              What if I'm not happy with the clean?
+              <span data-i18n="faq.q6">Do you bring cleaning supplies?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
-            <div class="faq-answer"><p>Tell us within 24 hours and we'll send a team back to re-clean the areas in question at no cost. That's our 100% happiness guarantee — no awkward conversations required.</p></div>
+            <div class="faq-answer"><p data-i18n="faq.a6">Yes — our team arrives with everything needed, including HEPA-filter vacuums, microfiber cloths and eco-friendly products. Prefer we use your own products? Just note it when booking.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span data-i18n="faq.q7">Can I reschedule, and what if I'm not happy?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer"><p data-i18n="faq.a7">Reschedule or cancel free of charge up to 24 hours before your appointment. If you're not happy with any area, tell us within 24 hours of the clean and we'll come back and re-clean it at no cost.</p></div>
           </div>
         </div>
       </div>
@@ -504,95 +501,87 @@
     <section class="booking" id="book">
       <div class="container booking-grid">
         <div class="booking-intro reveal">
-          <span class="section-eyebrow eyebrow-light">GET STARTED TODAY</span>
-          <h2>Your sparkling home is one click away.</h2>
-          <p>Estimate your price instantly, then send us your details. We'll confirm your slot within one business day — usually within the hour.</p>
+          <span class="section-eyebrow eyebrow-light" data-i18n="book.eyebrow">GET STARTED TODAY</span>
+          <h2 data-i18n="book.title">Your sparkling home is one click away.</h2>
+          <p data-i18n="book.lead">Use the instant estimator, then send us your details. We'll confirm your slot and exact price within one business day — usually within the hour.</p>
 
-          <div class="estimator" aria-label="Instant price estimator">
+          <div class="estimator" aria-label="Instant price estimator" data-i18n-aria="est.aria">
             <div class="estimator-head">
-              <h3>Instant estimate</h3>
-              <span class="estimator-tag">No obligation</span>
+              <h3 data-i18n="est.title">Instant estimate</h3>
+              <span class="estimator-tag" data-i18n="est.tag">No obligation</span>
             </div>
             <div class="estimate-row">
-              <label for="bedrooms">Bedrooms <output id="bedroomsOut">2</output></label>
-              <input type="range" id="bedrooms" min="1" max="5" value="2" />
-            </div>
-            <div class="estimate-row">
-              <label for="bathrooms">Bathrooms <output id="bathroomsOut">1</output></label>
-              <input type="range" id="bathrooms" min="1" max="4" value="1" />
-            </div>
-            <div class="estimate-row">
-              <label for="cleanType">Type of clean</label>
-              <select id="cleanType">
-                <option value="Regular Home Cleaning" selected>Regular Home Cleaning</option>
-                <option value="Deep Cleaning">Deep Cleaning</option>
-                <option value="Move-In / Move-Out">Move-In / Move-Out</option>
-                <option value="Eco-Friendly Care">Eco-Friendly Care</option>
-                <option value="Essential">Essential (2 hrs min)</option>
-                <option value="Signature">Signature (3 hrs min)</option>
-                <option value="Deep Reset">Deep Reset (5 hrs min)</option>
+              <label for="packageSelect" data-i18n="est.package">Package</label>
+              <select id="packageSelect">
+                <option value="Apartment Cleaning" data-i18n="est.opt.apt" selected>Apartment · 2 hrs minimum</option>
+                <option value="House Cleaning" data-i18n="est.opt.house">House · 3 hrs minimum</option>
               </select>
             </div>
-            <div class="estimate-total">
-              <span>Estimated price <small id="estimateHours">2.5 hrs × $40/hr</small></span>
-              <strong id="estimatePrice">$100</strong>
+            <div class="estimate-row">
+              <label for="extraHours"><span data-i18n="est.extra">Extra time</span> <output id="extraHoursOut">0 hrs</output></label>
+              <input type="range" id="extraHours" min="0" max="4" step="1" value="0" />
+              <span class="est-extra-hint" data-i18n="est.extraHint">Each extra hour: +CA$70 (2 cleaners)</span>
             </div>
-            <p class="estimate-fine">Billed at $40 per hour · 2-hour minimum. Final time and price confirmed before your booking.</p>
+            <label class="est-loyalty" for="loyalty">
+              <input type="checkbox" id="loyalty" />
+              <span data-i18n="est.loyalty">This is my 4th+ booking — apply 5% off (pay 95%)</span>
+            </label>
+            <div class="estimate-total">
+              <span><span data-i18n="est.total">Estimated total</span> <small id="estimateBreakdown">2 hrs × 2 cleaners × CA$35/hr</small></span>
+              <strong id="estimatePrice">CA$140</strong>
+            </div>
+            <p class="estimate-discount" id="estimateDiscount" hidden></p>
+            <p class="estimate-fine" data-i18n="est.fine">CA$35 per cleaner per hour × 2 cleaners. Parking not included for House visits. Final time and price are confirmed before your booking.</p>
           </div>
         </div>
 
         <div class="booking-form-wrap reveal">
           <div class="form-card">
-            <h3>Request your free quote</h3>
-            <p>Prefer to talk? Call <a href="tel:+14373627883">(437) 362-7883</a></p>
+            <h3 data-i18n="form.title">Request your free quote</h3>
+            <p data-i18n="form.call">Prefer to talk? Call <a href="tel:+14379895181">437-989-5181</a></p>
             <form id="quoteForm" novalidate>
               <div class="form-row">
                 <div class="field">
-                  <label for="name">Full name</label>
-                  <input type="text" id="name" name="name" placeholder="Yanzhang" autocomplete="name" required />
+                  <label for="name" data-i18n="form.name">Full name</label>
+                  <input type="text" id="name" name="name" placeholder="Yanzhang" data-i18n-placeholder="form.namePh" autocomplete="name" required />
                   <span class="field-error" aria-live="polite"></span>
                 </div>
                 <div class="field">
-                  <label for="phone">Phone number</label>
-                  <input type="tel" id="phone" name="phone" placeholder="(437) 362-7883" autocomplete="tel" required />
+                  <label for="phone" data-i18n="form.phone">Phone number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="437-989-5181" autocomplete="tel" required />
                   <span class="field-error" aria-live="polite"></span>
                 </div>
               </div>
               <div class="field">
-                <label for="email">Email address</label>
+                <label for="email" data-i18n="form.email">Email address</label>
                 <input type="email" id="email" name="email" placeholder="276938933zy@gmail.com" autocomplete="email" required />
                 <span class="field-error" aria-live="polite"></span>
               </div>
               <div class="form-row">
                 <div class="field">
-                  <label for="service">Service</label>
+                  <label for="service" data-i18n="form.service">Package</label>
                   <select id="service" name="service" required>
-                    <option value="Regular Home Cleaning">Regular Home Cleaning</option>
-                    <option value="Deep Cleaning">Deep Cleaning</option>
-                    <option value="Move-In / Move-Out">Move-In / Move-Out</option>
-                    <option value="Eco-Friendly Care">Eco-Friendly Care</option>
-                    <option value="Essential">Essential</option>
-                    <option value="Signature">Signature</option>
-                    <option value="Deep Reset">Deep Reset</option>
+                    <option value="Apartment Cleaning" data-i18n="form.opt.apt">Apartment Cleaning</option>
+                    <option value="House Cleaning" data-i18n="form.opt.house">House Cleaning</option>
                   </select>
                 </div>
                 <div class="field">
-                  <label for="date">Preferred date</label>
+                  <label for="date" data-i18n="form.date">Preferred date</label>
                   <input type="date" id="date" name="date" required />
                   <span class="field-error" aria-live="polite"></span>
                 </div>
               </div>
               <div class="field">
-                <label for="notes">Anything we should know? <span class="optional">(optional)</span></label>
-                <textarea id="notes" name="notes" rows="3" placeholder="Pets, parking details, areas to focus on..."></textarea>
+                <label for="notes"><span data-i18n="form.notes">Anything we should know?</span> <span class="optional" data-i18n="form.optional">(optional)</span></label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Parking situation, pets, extra hours needed..." data-i18n-placeholder="form.notesPh"></textarea>
               </div>
-              <button class="btn btn-primary btn-block btn-lg" type="submit">Request My Free Quote →</button>
-              <p class="form-fine">No credit card needed. We'll never share your details.</p>
+              <button class="btn btn-primary btn-block btn-lg" type="submit" id="submitBtn"><span id="submitLabel" data-i18n="form.submit">Request My Free Quote →</span></button>
+              <p class="form-fine" data-i18n="form.fine">No credit card needed. We'll never share your details.</p>
               <div class="form-success" id="formSuccess" role="status" hidden>
                 <span class="success-icon" aria-hidden="true">✓</span>
                 <div>
-                  <strong>Thanks, <span id="successName"></span>!</strong>
-                  <p>Your request for <span id="successService"></span> is noted. A Yane coordinator will reach out within one business day to confirm your time and exact quote.</p>
+                  <strong id="successTitle"></strong>
+                  <p id="successBody"></p>
                 </div>
               </div>
             </form>
@@ -608,45 +597,41 @@
       <div class="footer-brand">
         <a class="brand" href="#top">
           <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 40 40" fill="none">
-              <rect width="40" height="40" rx="12" fill="#1f7a6c" />
-              <path d="M20 9l2.3 6.7L29 18l-6.7 2.3L20 27l-2.3-6.7L11 18l6.7-2.3L20 9z" fill="#fff" />
-              <circle cx="29.5" cy="10.5" r="2" fill="#f2b880" />
-              <circle cx="11" cy="28" r="1.5" fill="#f2b880" />
-            </svg>
+            <img src="assets/yane-logo.png" alt="" width="46" height="46" />
           </span>
-          <span class="brand-text"><strong>Yane</strong><small>HOME CLEANING CO.</small></span>
+          <span class="brand-text"><strong>Yane</strong><small data-i18n="brand.sub">HOME CLEANING CO.</small></span>
         </a>
-        <p>Making everyday life a little lighter, one spotless home at a time. Locally owned, professionally trained, and genuinely proud of our work.</p>
+        <p data-i18n="footer.about">Making everyday life a little lighter, one spotless home at a time. Locally owned by Yanzhang, professionally trained, and proud to serve York Region and Toronto.</p>
       </div>
       <div class="footer-col">
-        <h4>Explore</h4>
-        <a href="#services">Services</a>
-        <a href="#why">Why Yane</a>
-        <a href="#how">How It Works</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
+        <h4 data-i18n="footer.explore">Explore</h4>
+        <a href="#packages" data-i18n="nav.packages">Packages</a>
+        <a href="#why" data-i18n="nav.why">Why Us</a>
+        <a href="#how" data-i18n="nav.how">How It Works</a>
+        <a href="#areas" data-i18n="footer.areas">Service Areas</a>
+        <a href="#offer" data-i18n="footer.discount">3-Booking Discount</a>
+        <a href="#faq" data-i18n="footer.faq">FAQ</a>
       </div>
       <div class="footer-col">
-        <h4>Services</h4>
-        <a href="#book" data-service="Regular Home Cleaning">Regular Cleaning</a>
-        <a href="#book" data-service="Deep Cleaning">Deep Cleaning</a>
-        <a href="#book" data-service="Move-In / Move-Out">Move-In / Move-Out</a>
-        <a href="#book" data-service="Eco-Friendly Care">Eco-Friendly Care</a>
+        <h4 data-i18n="footer.packagesCol">Packages</h4>
+        <a href="#book" data-service="Apartment Cleaning" data-i18n="footer.svc1">Apartment Cleaning</a>
+        <a href="#book" data-service="House Cleaning" data-i18n="footer.svc2">House Cleaning</a>
+        <a href="#offer" data-i18n="footer.discount">3-Booking Discount</a>
       </div>
       <div class="footer-col">
-        <h4>Get in touch</h4>
-        <a href="tel:+14373627883">(437) 362-7883</a>
+        <h4 data-i18n="footer.contact">Get in touch</h4>
+        <a href="tel:+14379895181">437-989-5181</a>
         <a href="mailto:276938933zy@gmail.com">276938933zy@gmail.com</a>
-        <p class="footer-hours">Mon–Sun · 7:00 AM – 8:00 PM<br />Serving Maple Grove, Riverside &amp; Oakwood</p>
+        <p class="footer-hours" data-i18n="footer.hours">Mon–Sun · 7:00 AM – 8:00 PM<br />Richmond Hill · Markham · North York · Scarborough</p>
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© <span id="year">2026</span> Yane Home Cleaning Co. All rights reserved.</span>
-      <span>Owned by Yanzhang · Bonded &amp; Insured</span>
+      <span>© <span id="year">2026</span> Yane Home Cleaning Co. <span data-i18n="footer.rights">All rights reserved.</span></span>
+      <span data-i18n="footer.owner">Owned by Yanzhang · Bonded &amp; Insured</span>
     </div>
   </footer>
 
+  <script src="i18n.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>
