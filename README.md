@@ -34,4 +34,4 @@ Open `index.html` directly in any modern browser — no build step, dependencies
 
 ## Note on the quote form
 
-The quote form validates input and shows a confirmation entirely in the browser. It does not send data anywhere — connect a backend or form service (such as Formspree or Netlify Forms) to receive real bookings. The brand name "Yane", reviews, and the 2,400+ / 4.9 rating figures are sample marketing content you can replace with your own.
+The quote form collects name, phone, email, package, preferred date, optional notes, and the required service address; it validates input and shows a confirmation (including the address) entirely in the browser. It does not send data anywhere — connect a backend or form service (such as Formspree or Netlify Forms) to receive real bookings. The brand name "Yane", reviews, and the 2,400+ / 4.9 rating figures are sample marketing content you can replace with your own.

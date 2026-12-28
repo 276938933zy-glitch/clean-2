@@ -575,6 +575,11 @@
                 <label for="notes"><span data-i18n="form.notes">Anything we should know?</span> <span class="optional" data-i18n="form.optional">(optional)</span></label>
                 <textarea id="notes" name="notes" rows="3" placeholder="Parking situation, pets, extra hours needed..." data-i18n-placeholder="form.notesPh"></textarea>
               </div>
+              <div class="field">
+                <label for="address" data-i18n="form.address">Service address</label>
+                <input type="text" id="address" name="address" placeholder="e.g. 123 Yonge St, Richmond Hill" data-i18n-placeholder="form.addressPh" autocomplete="street-address" required />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
               <button class="btn btn-primary btn-block btn-lg" type="submit" id="submitBtn"><span id="submitLabel" data-i18n="form.submit">Request My Free Quote →</span></button>
               <p class="form-fine" data-i18n="form.fine">No credit card needed. We'll never share your details.</p>
               <div class="form-success" id="formSuccess" role="status" hidden>

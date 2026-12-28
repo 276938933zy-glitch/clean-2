@@ -158,10 +158,12 @@
     phone: (v) => (/^[\d()+\-\s.]{10,}$/.test(v.trim()) && v.replace(/\D/g, '').length >= 10 ? '' : 'js.err.phone'),
     email: (v) => (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : 'js.err.email'),
     date: (v) => (v ? (v < isoToday ? 'js.err.datePast' : '') : 'js.err.date'),
+    address: (v) => (v.trim().length >= 5 && /[A-Za-z0-9\u4e00-\u9fff]/.test(v) ? '' : 'js.err.address'),
   };
 
   let sent = false;
   let sentFirstName = '';
+  let sentAddress = '';
 
   function showFieldError(name, errorKey, force) {
     const input = form.elements[name];
@@ -181,7 +183,7 @@
     const option = serviceSelect.options[serviceSelect.selectedIndex];
     const serviceLabel = option ? option.textContent.trim() : serviceSelect.value;
     successTitle.textContent = t('form.successTitle', { name: sentFirstName });
-    successBody.textContent = t('form.successBody', { service: serviceLabel });
+    successBody.textContent = t('form.successBody', { service: serviceLabel, address: sentAddress });
   }
 
   form.addEventListener('submit', (e) => {
@@ -200,6 +202,7 @@
 
     sent = true;
     sentFirstName = form.elements.name.value.trim().split(/\s+/)[0];
+    sentAddress = form.elements.address.value.trim();
     renderSuccess();
     success.hidden = false;
     submitBtn.disabled = true;
