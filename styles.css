@@ -291,24 +291,12 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-radius: 36px;
   z-index: -1;
 }
-.room-art {
+.hero-photo {
+  display: block;
   width: 100%;
   height: auto;
   border-radius: 20px;
-}
-.sparkles path, .sparkles circle {
-  animation: twinkle 3.6s ease-in-out infinite;
-  transform-box: fill-box;
-  transform-origin: center;
-}
-.sparkles path:nth-child(2) { animation-delay: 0.8s; }
-.sparkles path:nth-child(3) { animation-delay: 1.6s; }
-.sparkles circle:nth-child(4) { animation-delay: 1.1s; }
-.sparkles circle:nth-child(5) { animation-delay: 2s; }
-.sparkles circle:nth-child(6) { animation-delay: 0.4s; }
-@keyframes twinkle {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.45; transform: scale(0.78); }
+  background: var(--primary-light);
 }
 .floating-card {
   position: absolute;
@@ -947,6 +935,45 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .form-success strong { display: block; margin-bottom: 4px; }
 .form-success p { font-size: 0.86rem; color: var(--ink-soft); }
+
+.form-error {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-top: 20px;
+  padding: 18px;
+  background: #fdf1f0;
+  border: 1px solid rgba(201, 63, 58, 0.3);
+  border-radius: 14px;
+}
+.form-error[hidden] { display: none; }
+.error-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #c93f3a;
+  color: #fff;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.form-error strong { display: block; margin-bottom: 4px; }
+.form-error p { font-size: 0.86rem; color: var(--ink-soft); }
+.form-error a { color: #a8322e; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Hidden field used as a spam honeypot (kept off-screen for real visitors and bots alike) */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.btn:disabled { cursor: not-allowed; opacity: 0.85; transform: none; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: #fff; border-top: 1px solid var(--line); color: var(--ink-soft); padding: 68px 0 28px; }

@@ -14,6 +14,14 @@
     'House Cleaning': { baseHours: 3, maxExtraHours: 4 },
   };
 
+  /* ---------- Booking delivery (Web3Forms) ---------- */
+  // Bookings are emailed to 276938933zy@gmail.com through Web3Forms (https://web3forms.com).
+  // The Access Key is an alias for that inbox and is safe to expose in client-side code.
+  // Keep it in sync with the hidden "access_key" input in index.html (no-JavaScript fallback).
+  const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
+  const WEB3FORMS_ACCESS_KEY = '2fa518d3-9dc3-48dd-af37-6043c4b252f8';
+  const FORM_TIMEOUT_MS = 15000;
+
   /* ---------- i18n helpers ---------- */
   let currentLang = 'en';
 
@@ -62,6 +70,10 @@
   const success = document.getElementById('formSuccess');
   const successTitle = document.getElementById('successTitle');
   const successBody = document.getElementById('successBody');
+  const error = document.getElementById('formError');
+  const errorTitle = document.getElementById('errorTitle');
+  const errorBody = document.getElementById('errorBody');
+  const formBotcheck = document.getElementById('formBotcheck');
 
   /* ---------- Header shadow ---------- */
   const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 12);
@@ -161,9 +173,10 @@
     address: (v) => (v.trim().length >= 5 && /[A-Za-z0-9\u4e00-\u9fff]/.test(v) ? '' : 'js.err.address'),
   };
 
-  let sent = false;
+  let formState = 'idle'; // idle | sending | sent | error
   let sentFirstName = '';
   let sentAddress = '';
+  let sentService = '';
 
   function showFieldError(name, errorKey, force) {
     const input = form.elements[name];
@@ -179,15 +192,57 @@
     input.addEventListener('input', () => showFieldError(name, validators[name](input.value), false));
   });
 
-  function renderSuccess() {
+  const currentServiceLabel = () => {
     const option = serviceSelect.options[serviceSelect.selectedIndex];
-    const serviceLabel = option ? option.textContent.trim() : serviceSelect.value;
+    return option ? option.textContent.trim() : serviceSelect.value;
+  };
+
+  function renderSuccess() {
     successTitle.textContent = t('form.successTitle', { name: sentFirstName });
-    successBody.textContent = t('form.successBody', { service: serviceLabel, address: sentAddress });
+    successBody.textContent = t('form.successBody', { service: sentService, address: sentAddress });
   }
 
-  form.addEventListener('submit', (e) => {
+  function renderError() {
+    errorTitle.textContent = t('form.errorTitle');
+    errorBody.innerHTML = t('form.errorBody');
+  }
+
+  // Keeps the button, labels and feedback boxes in sync with the current state and language.
+  function renderFormState() {
+    const sending = formState === 'sending';
+    const booked = formState === 'sent';
+    const failed = formState === 'error';
+
+    submitBtn.disabled = sending || booked;
+    submitLabel.textContent = t(sending ? 'form.sending' : booked ? 'form.sent' : 'form.submit');
+    success.hidden = !booked;
+    error.hidden = !failed;
+    if (booked) renderSuccess();
+    if (failed) renderError();
+  }
+
+  function readBooking() {
+    return {
+      name: form.elements.name.value.trim(),
+      phone: form.elements.phone.value.trim(),
+      email: form.elements.email.value.trim(),
+      service: currentServiceLabel(),
+      date: form.elements.date.value,
+      address: form.elements.address.value.trim(),
+      notes: form.elements.notes.value.trim(),
+    };
+  }
+
+  function showFormError() {
+    formState = 'error';
+    renderFormState();
+    error.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (formState === 'sending' || formState === 'sent') return;
+
     let firstInvalid = null;
     Object.keys(validators).forEach((name) => {
       const input = form.elements[name];
@@ -200,14 +255,60 @@
       return;
     }
 
-    sent = true;
-    sentFirstName = form.elements.name.value.trim().split(/\s+/)[0];
-    sentAddress = form.elements.address.value.trim();
-    renderSuccess();
-    success.hidden = false;
-    submitBtn.disabled = true;
-    submitLabel.textContent = t('form.sent');
-    success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    const booking = readBooking();
+    formState = 'sending';
+    renderFormState();
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), FORM_TIMEOUT_MS);
+    try {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Yane booking request — ${booking.service} (${booking.date})`,
+          from_name: 'Yane Website',
+          replyto: booking.email,
+          botcheck: formBotcheck && formBotcheck.checked ? 'on' : '',
+          name: booking.name,
+          phone: booking.phone,
+          email: booking.email,
+          service: booking.service,
+          date: booking.date,
+          address: booking.address,
+          notes: booking.notes || '—',
+          language: currentLang === 'zh' ? '简体中文' : 'English',
+          submitted_at: new Date().toLocaleString('en-US', {
+            timeZone: 'America/Toronto',
+            year: 'numeric', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit',
+          }) + ' (Toronto)',
+          // "redirect" is intentionally omitted so Web3Forms answers this AJAX request with JSON.
+        }),
+        signal: controller.signal,
+      });
+      const data = await response.json().catch(() => null);
+      // Only report success when Web3Forms explicitly accepts the submission.
+      const accepted = response.ok && data && (data.success === true || data.success === 'true');
+      if (!accepted) {
+        const providerMessage = data && typeof data.message === 'string' ? data.message : '';
+        console.warn('Yane booking was not accepted by Web3Forms:', providerMessage || `HTTP ${response.status}`);
+        showFormError();
+        return;
+      }
+
+      sentFirstName = booking.name.split(/\s+/)[0];
+      sentAddress = booking.address;
+      sentService = booking.service;
+      formState = 'sent';
+      renderFormState();
+      success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } catch (err) {
+      console.warn('Yane booking could not be sent:', err && err.name === 'AbortError' ? 'request timed out' : err);
+      showFormError();
+    } finally {
+      clearTimeout(timer);
+    }
   });
 
   /* ---------- Language switching ---------- */
@@ -228,6 +329,9 @@
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
       el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria')));
     });
+    document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+      el.setAttribute('alt', t(el.getAttribute('data-i18n-alt')));
+    });
     langButtons.forEach((btn) => {
       const active = btn.dataset.lang === currentLang;
       btn.classList.toggle('active', active);
@@ -243,10 +347,7 @@
         showFieldError(name, validators[name](input.value), true);
       }
     });
-    if (sent) {
-      renderSuccess();
-      submitLabel.textContent = t('form.sent');
-    }
+    renderFormState();
   }
 
   langButtons.forEach((btn) => btn.addEventListener('click', () => applyLanguage(btn.dataset.lang)));
