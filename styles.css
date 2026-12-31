@@ -1089,9 +1089,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ---------- Service areas ---------- */
 .areas-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 18px;
-  max-width: 1020px;
+  max-width: 1180px;
   margin-inline: auto;
 }
 .area-card {
@@ -1158,6 +1158,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .offer { padding: 0 0 76px; }
   .offer-card { grid-template-columns: 1fr; gap: 26px; padding: 34px 30px; }
   .areas-grid { grid-template-columns: repeat(2, 1fr); }
+  .area-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 9px); }
   .package-facts { margin-top: -20px; margin-bottom: 34px; }
 }
 
@@ -1179,6 +1180,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .offer-example { padding: 13px 15px; }
   .offer-example strong { font-size: 1.4rem; }
   .areas-grid { grid-template-columns: 1fr; max-width: 360px; }
+  .area-card:last-child:nth-child(odd) { grid-column: auto; width: auto; }
   .package-price-row strong { font-size: 2.4rem; }
 }
 

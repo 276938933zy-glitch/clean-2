@@ -2,8 +2,8 @@
    Keys are referenced by data-i18n attributes in index.html and by script.js. */
 window.YANY_I18N = {
   en: {
-    'meta.title': 'Yany | House Cleaning in Richmond Hill, Markham, North York & Scarborough',
-    'meta.desc': 'Professional 2-person cleaning teams at CA$35/hr per cleaner. Apartment cleans from CA$135 (2 hrs min.), house cleans from CA$205 (3 hrs min.). Serving Richmond Hill, Markham, North York and Scarborough. Book 3 times, get 5% off after.',
+    'meta.title': 'Yany | House Cleaning in Richmond Hill, Markham, North York, Scarborough & Vaughan',
+    'meta.desc': 'Professional 2-person cleaning teams at CA$35/hr per cleaner. Apartment cleans from CA$135 (2 hrs min.), house cleans from CA$205 (3 hrs min.). Serving Richmond Hill, Markham, North York, Scarborough and Vaughan. Book 3 times, get 5% off after.',
     'brand.sub': 'HOME CLEANING CO.',
     'skip': 'Skip to content',
 
@@ -27,7 +27,7 @@ window.YANY_I18N = {
     'hero.lead': 'Life is busy. Cleaning shouldn\'t be. Yany sends a 2-person team of vetted, detail-obsessed local pros — at CA$35/hour per cleaner, with every supply included.',
     'hero.cta1': 'Book Your Clean',
     'hero.cta2': 'Explore Packages',
-    'hero.areas': 'Serving Richmond Hill · Markham · North York · Scarborough',
+    'hero.areas': 'Serving Richmond Hill · Markham · North York · Scarborough · Vaughan',
     'hero.artAlt': 'Two Yany housekeepers in neat uniforms making a bed in a bright, upscale bedroom',
 
     'pkg.eyebrow': 'OUR PACKAGES',
@@ -96,7 +96,7 @@ window.YANY_I18N = {
     'how.eyebrow': 'HOW IT WORKS',
     'how.title': 'From booked to spotless in three easy steps.',
     'how.s1t': 'Pick your package &amp; area',
-    'how.s1d': 'Choose Apartment (2 hrs min.) or House (3 hrs min.), and tell us whether you\'re in Richmond Hill, Markham, North York or Scarborough.',
+    'how.s1d': 'Choose Apartment (2 hrs min.) or House (3 hrs min.), and tell us whether you\'re in Richmond Hill, Markham, North York, Scarborough or Vaughan.',
     'how.s2t': 'Get a clear quote &amp; time',
     'how.s2d': 'We confirm your start time, estimated hours and total price before your visit.',
     'how.s3t': 'Enjoy your fresh start',
@@ -104,11 +104,13 @@ window.YANY_I18N = {
 
     'areas.eyebrow': 'SERVICE AREAS',
     'areas.title': 'Cleaning homes across York Region &amp; Toronto\'s east end.',
-    'areas.lead': 'We currently serve four communities. Not sure if you\'re covered? Call or email us and we\'ll confirm.',
+    'areas.lead': 'We currently serve five communities. Not sure if you\'re covered? Call or email us and we\'ll confirm.',
     'area.rh': 'Richmond Hill',
     'area.rhSub': 'York Region',
     'area.mk': 'Markham',
     'area.mkSub': 'York Region',
+    'area.va': 'Vaughan',
+    'area.vaSub': 'York Region',
     'area.ny': 'North York',
     'area.nySub': 'Toronto',
     'area.sc': 'Scarborough',
@@ -118,7 +120,7 @@ window.YANY_I18N = {
     'faq.title': 'Questions? We\'ve got answers.',
     'faq.intro': 'Still curious? Call <a href="tel:+14379895181">437-989-5181</a> or email <a href="mailto:276938933zy@gmail.com">276938933zy@gmail.com</a> — we reply 7 days a week.',
     'faq.q1': 'Which areas do you serve?',
-    'faq.a1': 'We currently serve Richmond Hill, Markham, North York and Scarborough. If you\'re nearby but not sure whether you\'re covered, contact us and we\'ll let you know.',
+    'faq.a1': 'We currently serve Richmond Hill, Markham, North York, Scarborough and Vaughan. If you\'re nearby but not sure whether you\'re covered, contact us and we\'ll let you know.',
     'faq.q2': 'How is the price calculated?',
     'faq.a2': 'We charge CA$35 per cleaner per hour, with two cleaners on every visit — that\'s CA$70 per hour for the team. The Apartment package starts at 2 hours (CA$135) and the House package starts at 3 hours (CA$205); both include a CA$5 package discount. Extra time is quoted before we begin.',
     'faq.q3': 'Can I book just 1 hour?',
@@ -177,7 +179,7 @@ window.YANY_I18N = {
     'footer.contact': 'Get in touch',
     'footer.svc1': 'Apartment Cleaning',
     'footer.svc2': 'House Cleaning',
-    'footer.hours': 'Mon–Sun · 7:00 AM – 8:00 PM<br />Richmond Hill · Markham · North York · Scarborough',
+    'footer.hours': 'Mon–Sun · 7:00 AM – 8:00 PM<br />Richmond Hill · Markham · North York · Scarborough · Vaughan',
     'footer.rights': 'All rights reserved.',
 
     'js.err.name': 'Please enter your name.',
@@ -192,8 +194,8 @@ window.YANY_I18N = {
     'js.hrs': 'hrs'
   },
   zh: {
-    'meta.title': 'Yany 清新家政 | 列治文山 · 万锦 · 北约克 · 士嘉堡 住宅清洁',
-    'meta.desc': '专业双人清洁团队，每位清洁员每小时 CA$35。公寓清洁 CA$135 起（2 小时起），住宅清洁 CA$205 起（3 小时起）。服务列治文山、万锦、北约克及士嘉堡。预约满 3 次，之后每次享 5% 优惠（95 折）。',
+    'meta.title': 'Yany 清新家政 | 列治文山 · 万锦 · 北约克 · 士嘉堡 · 旺市 住宅清洁',
+    'meta.desc': '专业双人清洁团队，每位清洁员每小时 CA$35。公寓清洁 CA$135 起（2 小时起），住宅清洁 CA$205 起（3 小时起）。服务列治文山、万锦、北约克、士嘉堡及旺市。预约满 3 次，之后每次享 5% 优惠（95 折）。',
     'brand.sub': '住宅清洁公司',
     'skip': '跳至主要内容',
 
@@ -217,7 +219,7 @@ window.YANY_I18N = {
     'hero.lead': '生活已经很忙，清洁不该再占用您的时间。Yany 派出经过审核、注重细节的双人本地清洁团队——每位清洁员每小时仅 CA$35，清洁用品全包。',
     'hero.cta1': '立即预约清洁',
     'hero.cta2': '查看清洁套餐',
-    'hero.areas': '服务区域：列治文山 · 万锦 · 北约克 · 士嘉堡',
+    'hero.areas': '服务区域：列治文山 · 万锦 · 北约克 · 士嘉堡 · 旺市',
     'hero.artAlt': '两位身穿整洁制服的 Yany 家政人员正在明亮高级的卧室里整理床铺',
 
     'pkg.eyebrow': '清洁套餐',
@@ -286,7 +288,7 @@ window.YANY_I18N = {
     'how.eyebrow': '服务流程',
     'how.title': '三步预约，轻松拥有洁净家居。',
     'how.s1t': '选择套餐与服务区域',
-    'how.s1d': '选择公寓套餐（2 小时起）或住宅套餐（3 小时起），并告诉我们您位于列治文山、万锦、北约克还是士嘉堡。',
+    'how.s1d': '选择公寓套餐（2 小时起）或住宅套餐（3 小时起），并告诉我们您位于列治文山、万锦、北约克、士嘉堡还是旺市。',
     'how.s2t': '确认报价与时间',
     'how.s2d': '我们会确认上门时间、预计时长与总价。',
     'how.s3t': '享受焕然一新的家',
@@ -294,11 +296,13 @@ window.YANY_I18N = {
 
     'areas.eyebrow': '服务区域',
     'areas.title': '服务约克区及多伦多东部社区。',
-    'areas.lead': '目前服务以下四个区域。不确定是否在范围内？欢迎来电或邮件确认。',
+    'areas.lead': '目前服务以下五个区域。不确定是否在范围内？欢迎来电或邮件确认。',
     'area.rh': '列治文山',
     'area.rhSub': '约克区',
     'area.mk': '万锦',
     'area.mkSub': '约克区',
+    'area.va': '旺市',
+    'area.vaSub': '约克区',
     'area.ny': '北约克',
     'area.nySub': '多伦多',
     'area.sc': '士嘉堡',
@@ -308,7 +312,7 @@ window.YANY_I18N = {
     'faq.title': '有问题？我们来解答。',
     'faq.intro': '还有其他疑问？请致电 <a href="tel:+14379895181">437-989-5181</a> 或发送邮件至 <a href="mailto:276938933zy@gmail.com">276938933zy@gmail.com</a>，我们每周 7 天回复。',
     'faq.q1': '你们服务哪些区域？',
-    'faq.a1': '目前服务列治文山、万锦、北约克和士嘉堡。如果您住在周边但不确认是否在范围内，欢迎联系我们。',
+    'faq.a1': '目前服务列治文山、万锦、北约克、士嘉堡和旺市。如果您住在周边但不确认是否在范围内，欢迎联系我们。',
     'faq.q2': '价格如何计算？',
     'faq.a2': '每位清洁员每小时 CA$35，每次上门均为两人，即团队每小时 CA$70。公寓套餐 2 小时起（CA$135），住宅套餐 3 小时起（CA$205），均含 CA$5 套餐优惠。如需加时，我们会在开始前报价确认。',
     'faq.q3': '可以只预约 1 小时吗？',
@@ -367,7 +371,7 @@ window.YANY_I18N = {
     'footer.contact': '联系我们',
     'footer.svc1': '公寓清洁',
     'footer.svc2': '住宅清洁',
-    'footer.hours': '周一至周日 · 早 7:00 – 晚 8:00<br />列治文山 · 万锦 · 北约克 · 士嘉堡',
+    'footer.hours': '周一至周日 · 早 7:00 – 晚 8:00<br />列治文山 · 万锦 · 北约克 · 士嘉堡 · 旺市',
     'footer.rights': '保留所有权利。',
 
     'js.err.name': '请输入您的姓名。',

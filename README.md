@@ -11,7 +11,7 @@ Open `index.html` directly in any modern browser — no build step, dependencies
 - Phone: 437-989-5181
 - Email: 276938933zy@gmail.com
 - Rate: CA$35 per cleaner per hour, 2 cleaners on every visit (CA$70/hr for the team)
-- Service areas: Richmond Hill, Markham, North York, Scarborough
+- Service areas: Richmond Hill, Markham, North York, Scarborough, Vaughan
 
 ## Packages
 
