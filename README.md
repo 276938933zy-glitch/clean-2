@@ -52,4 +52,4 @@ Setup and details:
 - The form must be served over http/https (the live GitHub Pages site or a local web server); it does not send when `index.html` is opened directly as a `file://` path.
 - Customer details pass through Web3Forms' servers on the way to the inbox. If you later prefer a different provider, the `fetch()` call in `script.js` can be pointed at Formspree or your own backend.
 
-The brand name "Yane", customer reviews, and other marketing copy are sample content you can replace with your own.
+The brand name "Yane" and other marketing copy are sample content you can replace with your own.
