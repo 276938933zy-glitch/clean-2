@@ -103,7 +103,7 @@ window.YANY_I18N = {
     'how.s3d': 'Two cleaners arrive with everything needed, follow our room-by-room checklist and leave your home sparkling.',
 
     'areas.eyebrow': 'SERVICE AREAS',
-    'areas.title': 'Cleaning homes across York Region &amp; Toronto\'s east end.',
+    'areas.title': 'Cleaning homes across York Region &amp; Toronto.',
     'areas.lead': 'We currently serve five communities. Not sure if you\'re covered? Call or email us and we\'ll confirm.',
     'area.rh': 'Richmond Hill',
     'area.rhSub': 'York Region',
@@ -295,7 +295,7 @@ window.YANY_I18N = {
     'how.s3d': '两名清洁员带齐工具准时上门，按房间清单逐项清洁，让家焕然一新。',
 
     'areas.eyebrow': '服务区域',
-    'areas.title': '服务约克区及多伦多东部社区。',
+    'areas.title': '服务约克区及多伦多。',
     'areas.lead': '目前服务以下五个区域。不确定是否在范围内？欢迎来电或邮件确认。',
     'area.rh': '列治文山',
     'area.rhSub': '约克区',
