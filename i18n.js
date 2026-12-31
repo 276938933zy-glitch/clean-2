@@ -73,6 +73,14 @@ window.YANY_I18N = {
     'offer.save2': 'save CA$10.25 · pay 95%',
     'offer.note': 'Discount applies after your 3rd completed booking. Tick the loyalty box in the estimator below to preview your price.',
 
+    'pay.eyebrow': 'PAYMENT METHODS',
+    'pay.title': 'Pay the way that works for you.',
+    'pay.lead': 'We accept Interac e-Transfer and cash.',
+    'pay.etransfer': 'Interac e-Transfer',
+    'pay.etransferDesc': 'Send payment directly through your online banking.',
+    'pay.cash': 'Cash',
+    'pay.cashDesc': 'Cash payments accepted.',
+
     'why.eyebrow': 'WHY HOMEOWNERS CHOOSE US',
     'why.title': 'Cleaning done right, every single time.',
     'why.lead': 'Yany isn\'t a gig marketplace. Our cleaners are trained team members, paid fairly and proud of their work — so you get the same consistent standard on every visit.',
@@ -263,6 +271,14 @@ window.YANY_I18N = {
     'offer.save1': '省 CA$6.75 · 支付 95%',
     'offer.save2': '省 CA$10.25 · 支付 95%',
     'offer.note': '优惠在第 3 次清洁完成后生效。可在下方估价器中勾选“老客户优惠”预览折后价格。',
+
+    'pay.eyebrow': '付款方式',
+    'pay.title': '选择适合您的付款方式。',
+    'pay.lead': '我们接受 Interac 电子转账及现金付款。',
+    'pay.etransfer': 'Interac 电子转账',
+    'pay.etransferDesc': '通过网上银行直接转账。',
+    'pay.cash': '现金',
+    'pay.cashDesc': '接受现金付款。',
 
     'why.eyebrow': '为什么选择我们',
     'why.title': '每一次清洁，都认真到位。',
