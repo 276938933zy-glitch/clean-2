@@ -32,7 +32,7 @@ Open `index.html` directly in any modern browser — no build step, dependencies
 - `index.html` — page content; translatable text uses `data-i18n` / `data-i18n-placeholder` / `data-i18n-aria` / `data-i18n-alt` attributes
 - `i18n.js` — English and Simplified Chinese strings (`window.YANE_I18N`)
 - `script.js` — language switching (persisted in `localStorage`, auto-detects Chinese browsers), mobile menu, FAQ accordion, instant estimator, package pre-selection, form validation and booking delivery via Web3Forms, scroll reveals
-- `assets/hero-cleaner.jpg` — hero photo of a cleaner mopping a bright living room (replaced the earlier SVG illustration)
+- `assets/hero-cleaner.jpg` — hero photo of two housekeepers in neat uniforms making a bed in a bright, upscale bedroom (1200×900; cropped from a free Pexels photo by Liliana Drew, photo 9462326)
 - `assets/yane-logo.png` — Yane mascot logo in the site's teal palette (header, footer, and browser tab icon)
 - `assets/yane-logo-original.png` — original navy version of the logo, kept as a backup
 - `styles.css` — styling and responsive layout

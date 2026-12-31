@@ -28,7 +28,7 @@ window.YANE_I18N = {
     'hero.cta1': 'Book Your Clean',
     'hero.cta2': 'Explore Packages',
     'hero.areas': 'Serving Richmond Hill · Markham · North York · Scarborough',
-    'hero.artAlt': 'A Yane cleaner in a blue apron mopping the floor of a bright, tidy living room',
+    'hero.artAlt': 'Two Yane housekeepers in neat uniforms making a bed in a bright, upscale bedroom',
 
     'pkg.eyebrow': 'OUR PACKAGES',
     'pkg.title': 'Two simple packages. One honest rate.',
@@ -220,7 +220,7 @@ window.YANE_I18N = {
     'hero.cta1': '立即预约清洁',
     'hero.cta2': '查看清洁套餐',
     'hero.areas': '服务区域：列治文山 · 万锦 · 北约克 · 士嘉堡',
-    'hero.artAlt': '身穿蓝色围裙的 Yane 清洁员正在明亮整洁的客厅里拖地',
+    'hero.artAlt': '两位身穿整洁制服的 Yane 家政人员正在明亮高级的卧室里整理床铺',
 
     'pkg.eyebrow': '清洁套餐',
     'pkg.title': '两种套餐，价格透明。',
