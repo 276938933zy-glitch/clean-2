@@ -1,8 +1,8 @@
-/* Yane — English / 简体中文 translations.
+/* Yany — English / 简体中文 translations.
    Keys are referenced by data-i18n attributes in index.html and by script.js. */
-window.YANE_I18N = {
+window.YANY_I18N = {
   en: {
-    'meta.title': 'Yane | House Cleaning in Richmond Hill, Markham, North York & Scarborough',
+    'meta.title': 'Yany | House Cleaning in Richmond Hill, Markham, North York & Scarborough',
     'meta.desc': 'Professional 2-person cleaning teams at CA$35/hr per cleaner. Apartment cleans from CA$135 (2 hrs min.), house cleans from CA$205 (3 hrs min.). Serving Richmond Hill, Markham, North York and Scarborough. Book 3 times, get 5% off after.',
     'brand.sub': 'HOME CLEANING CO.',
     'skip': 'Skip to content',
@@ -14,7 +14,7 @@ window.YANE_I18N = {
     'nav.faq': 'FAQ',
     'nav.cta': 'Get a Free Quote',
     'lang.aria': 'Switch language',
-    'brand.aria': 'Yane — home',
+    'brand.aria': 'Yany — home',
     'nav.aria': 'Main navigation',
     'menu.open': 'Open menu',
     'menu.close': 'Close menu',
@@ -24,11 +24,11 @@ window.YANE_I18N = {
     'hero.emailLabel': 'Email us',
 
     'hero.title': 'Come home to a <em>spotless</em> space.',
-    'hero.lead': 'Life is busy. Cleaning shouldn\'t be. Yane sends a 2-person team of vetted, detail-obsessed local pros — at CA$35/hour per cleaner, with every supply included.',
+    'hero.lead': 'Life is busy. Cleaning shouldn\'t be. Yany sends a 2-person team of vetted, detail-obsessed local pros — at CA$35/hour per cleaner, with every supply included.',
     'hero.cta1': 'Book Your Clean',
     'hero.cta2': 'Explore Packages',
     'hero.areas': 'Serving Richmond Hill · Markham · North York · Scarborough',
-    'hero.artAlt': 'Two Yane housekeepers in neat uniforms making a bed in a bright, upscale bedroom',
+    'hero.artAlt': 'Two Yany housekeepers in neat uniforms making a bed in a bright, upscale bedroom',
 
     'pkg.eyebrow': 'OUR PACKAGES',
     'pkg.title': 'Two simple packages. One honest rate.',
@@ -75,7 +75,7 @@ window.YANE_I18N = {
 
     'why.eyebrow': 'WHY HOMEOWNERS CHOOSE US',
     'why.title': 'Cleaning done right, every single time.',
-    'why.lead': 'Yane isn\'t a gig marketplace. Our cleaners are trained team members, paid fairly and proud of their work — so you get the same consistent standard on every visit.',
+    'why.lead': 'Yany isn\'t a gig marketplace. Our cleaners are trained team members, paid fairly and proud of their work — so you get the same consistent standard on every visit.',
     'why.b1t': 'Vetted 2-person teams',
     'why.b1d': 'Every visit is handled by two trained, background-checked cleaners.',
     'why.b2t': 'Transparent hourly pricing',
@@ -85,7 +85,7 @@ window.YANE_I18N = {
     'why.b4t': 'Green without the compromise',
     'why.b4d': 'Plant-based, low-fume products that are tough on grime and gentle on kids and pets.',
     'why.cta': 'Get your free quote',
-    'promise.badge': 'THE YANE PROMISE',
+    'promise.badge': 'THE YANY PROMISE',
     'promise.title': 'Spotless, or we come back free.',
     'promise.text': 'If anything isn\'t right, tell us within 24 hours and we\'ll re-clean it at no extra charge. No forms, no fuss.',
     'promise.c1': 'Room-by-room checklist on every visit',
@@ -148,7 +148,7 @@ window.YANE_I18N = {
     'form.title': 'Request your free quote',
     'form.call': 'Prefer to talk? Call <a href="tel:+14379895181">437-989-5181</a>',
     'form.name': 'Full name',
-    'form.namePh': 'Yanzhang',
+    'form.namePh': 'e.g. Alex Chen',
     'form.phone': 'Phone number',
     'form.email': 'Email address',
     'form.service': 'Package',
@@ -165,11 +165,11 @@ window.YANE_I18N = {
     'form.sent': 'Request Sent ✓',
     'form.fine': 'No credit card needed. We\'ll never share your details.',
     'form.successTitle': 'Thanks, {name}!',
-    'form.successBody': 'Your request for {service} at {address} has been sent. A Yane coordinator will reach out within one business day to confirm your time and exact quote.',
+    'form.successBody': 'Your request for {service} at {address} has been sent. A Yany coordinator will reach out within one business day to confirm your time and exact quote.',
     'form.errorTitle': 'We couldn\'t send your request',
     'form.errorBody': 'Something went wrong while sending. Please try again in a moment, or call or text <a href="tel:+14379895181">437-989-5181</a> or email <a href="mailto:276938933zy@gmail.com">276938933zy@gmail.com</a>.',
 
-    'footer.about': 'Making everyday life a little lighter, one spotless home at a time. Locally owned by Yanzhang, professionally trained, and proud to serve York Region and Toronto.',
+    'footer.about': 'Making everyday life a little lighter, one spotless home at a time. Professionally trained and proud to serve York Region and Toronto.',
     'footer.explore': 'Explore',
     'footer.packagesCol': 'Packages',
     'footer.areas': 'Service Areas',
@@ -180,7 +180,6 @@ window.YANE_I18N = {
     'footer.svc2': 'House Cleaning',
     'footer.hours': 'Mon–Sun · 7:00 AM – 8:00 PM<br />Richmond Hill · Markham · North York · Scarborough',
     'footer.rights': 'All rights reserved.',
-    'footer.owner': 'Owned by Yanzhang',
 
     'js.err.name': 'Please enter your name.',
     'js.err.phone': 'Please enter a valid phone number.',
@@ -194,7 +193,7 @@ window.YANE_I18N = {
     'js.hrs': 'hrs'
   },
   zh: {
-    'meta.title': 'Yane 清新家政 | 列治文山 · 万锦 · 北约克 · 士嘉堡 住宅清洁',
+    'meta.title': 'Yany 清新家政 | 列治文山 · 万锦 · 北约克 · 士嘉堡 住宅清洁',
     'meta.desc': '专业双人清洁团队，每位清洁员每小时 CA$35。公寓清洁 CA$135 起（2 小时起），住宅清洁 CA$205 起（3 小时起）。服务列治文山、万锦、北约克及士嘉堡。预约满 3 次，之后每次享 5% 优惠（95 折）。',
     'brand.sub': '住宅清洁公司',
     'skip': '跳至主要内容',
@@ -206,7 +205,7 @@ window.YANE_I18N = {
     'nav.faq': '常见问题',
     'nav.cta': '免费获取报价',
     'lang.aria': '切换语言',
-    'brand.aria': 'Yane — 返回首页',
+    'brand.aria': 'Yany — 返回首页',
     'nav.aria': '主导航',
     'menu.open': '打开菜单',
     'menu.close': '关闭菜单',
@@ -216,11 +215,11 @@ window.YANE_I18N = {
     'hero.emailLabel': '电子邮箱',
 
     'hero.title': '回到<em>一尘不染</em>的家。',
-    'hero.lead': '生活已经很忙，清洁不该再占用您的时间。Yane 派出经过审核、注重细节的双人本地清洁团队——每位清洁员每小时仅 CA$35，清洁用品全包。',
+    'hero.lead': '生活已经很忙，清洁不该再占用您的时间。Yany 派出经过审核、注重细节的双人本地清洁团队——每位清洁员每小时仅 CA$35，清洁用品全包。',
     'hero.cta1': '立即预约清洁',
     'hero.cta2': '查看清洁套餐',
     'hero.areas': '服务区域：列治文山 · 万锦 · 北约克 · 士嘉堡',
-    'hero.artAlt': '两位身穿整洁制服的 Yane 家政人员正在明亮高级的卧室里整理床铺',
+    'hero.artAlt': '两位身穿整洁制服的 Yany 家政人员正在明亮高级的卧室里整理床铺',
 
     'pkg.eyebrow': '清洁套餐',
     'pkg.title': '两种套餐，价格透明。',
@@ -267,7 +266,7 @@ window.YANE_I18N = {
 
     'why.eyebrow': '为什么选择我们',
     'why.title': '每一次清洁，都认真到位。',
-    'why.lead': 'Yane 不是零工平台。我们的清洁员是经过统一培训的正式团队成员，待遇稳定，并对自己的工作引以为豪——因此每次上门都能保持同样的一致标准。',
+    'why.lead': 'Yany 不是零工平台。我们的清洁员是经过统一培训的正式团队成员，待遇稳定，并对自己的工作引以为豪——因此每次上门都能保持同样的一致标准。',
     'why.b1t': '严格筛选的双人团队',
     'why.b1d': '每次上门由两名受过培训、通过背景审查的清洁员完成。',
     'why.b2t': '透明的计时收费',
@@ -277,7 +276,7 @@ window.YANE_I18N = {
     'why.b4t': '环保清洁，同样高效',
     'why.b4d': '植物基低挥发清洁产品，去污力强，对儿童和宠物更温和。',
     'why.cta': '免费获取报价',
-    'promise.badge': 'YANE 的承诺',
+    'promise.badge': 'YANY 的承诺',
     'promise.title': '不满意？免费返工。',
     'promise.text': '如有任何不满意，请在 24 小时内告知，我们将免费返工。无需填表，绝不推诿。',
     'promise.c1': '每次上门按房间清单逐项清洁',
@@ -357,11 +356,11 @@ window.YANE_I18N = {
     'form.sent': '已发送 ✓',
     'form.fine': '无需信用卡，我们绝不会泄露您的个人信息。',
     'form.successTitle': '谢谢您，{name}！',
-    'form.successBody': '您的「{service}」预约请求（地址：{address}）已发送给我们。Yane 专员会在一个工作日内联系您，确认时间和最终报价。',
+    'form.successBody': '您的「{service}」预约请求（地址：{address}）已发送给我们。Yany 专员会在一个工作日内联系您，确认时间和最终报价。',
     'form.errorTitle': '预约请求发送失败',
     'form.errorBody': '发送时出了点问题，请稍后重试；或直接致电/短信 <a href="tel:+14379895181">437-989-5181</a>，或发邮件至 <a href="mailto:276938933zy@gmail.com">276938933zy@gmail.com</a>。',
 
-    'footer.about': '让日常生活轻松一点，从每一个洁净的家开始。本地经营，业主 Yanzhang，专业培训，用心服务约克区与多伦多。',
+    'footer.about': '让日常生活轻松一点，从每一个洁净的家开始。专业培训，用心服务约克区与多伦多。',
     'footer.explore': '快速导航',
     'footer.packagesCol': '清洁套餐',
     'footer.areas': '服务区域',
@@ -372,7 +371,6 @@ window.YANE_I18N = {
     'footer.svc2': '住宅清洁',
     'footer.hours': '周一至周日 · 早 7:00 – 晚 8:00<br />列治文山 · 万锦 · 北约克 · 士嘉堡',
     'footer.rights': '保留所有权利。',
-    'footer.owner': '业主 Yanzhang',
 
     'js.err.name': '请输入您的姓名。',
     'js.err.phone': '请输入有效的电话号码。',

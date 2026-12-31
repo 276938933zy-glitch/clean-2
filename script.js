@@ -1,9 +1,9 @@
-/* Yane — language switching, estimator, validation and UI behaviors */
+/* Yany — language switching, estimator, validation and UI behaviors */
 (() => {
   'use strict';
 
-  const I18N = window.YANE_I18N || { en: {}, zh: {} };
-  const STORAGE_KEY = 'yane-lang';
+  const I18N = window.YANY_I18N || { en: {}, zh: {} };
+  const STORAGE_KEY = 'yany-lang';
 
   /* ---------- Pricing rules ---------- */
   const RATE_PER_CLEANER = 35;        // CA$ per cleaner per hour
@@ -268,8 +268,8 @@
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           access_key: WEB3FORMS_ACCESS_KEY,
-          subject: `New Yane booking request — ${booking.service} (${booking.date})`,
-          from_name: 'Yane Website',
+          subject: `New Yany booking request — ${booking.service} (${booking.date})`,
+          from_name: 'Yany Website',
           replyto: booking.email,
           botcheck: formBotcheck && formBotcheck.checked ? 'on' : '',
           name: booking.name,
@@ -293,7 +293,7 @@
       const accepted = response.ok && data && (data.success === true || data.success === 'true');
       if (!accepted) {
         const providerMessage = data && typeof data.message === 'string' ? data.message : '';
-        console.warn('Yane booking was not accepted by Web3Forms:', providerMessage || `HTTP ${response.status}`);
+        console.warn('Yany booking was not accepted by Web3Forms:', providerMessage || `HTTP ${response.status}`);
         showFormError();
         return;
       }
@@ -305,7 +305,7 @@
       renderFormState();
       success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     } catch (err) {
-      console.warn('Yane booking could not be sent:', err && err.name === 'AbortError' ? 'request timed out' : err);
+      console.warn('Yany booking could not be sent:', err && err.name === 'AbortError' ? 'request timed out' : err);
       showFormError();
     } finally {
       clearTimeout(timer);
