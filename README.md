@@ -18,10 +18,14 @@ Open `index.html` directly in any modern browser — no build step, dependencies
 
 | Package | Minimum | Price | Notes |
 | --- | --- | --- | --- |
-| Apartment Cleaning | 2 hours | CA$140 (`2 cleaners × 2 hrs × CA$35`) | Extra time CA$70/hr (2 cleaners); no 1-hour bookings |
-| House Cleaning | 3 hours | CA$210 (`2 cleaners × 3 hrs × CA$35`) | Extra time CA$70/hr (2 cleaners); parking not included |
+| Apartment Cleaning | 2 hours | CA$135 (`2 cleaners × 2 hrs × CA$35 − CA$5 package discount`) | Extra time CA$70/hr (2 cleaners) |
+| House Cleaning | 3 hours | CA$205 (`2 cleaners × 3 hrs × CA$35 − CA$5 package discount`) | Extra time CA$70/hr (2 cleaners) |
 
-**Loyalty discount:** after a customer books 3 times, every booking from the 4th onward is 5% off (they pay 95%). Apartment becomes CA$133; House becomes CA$199.50. The estimator includes a checkbox to preview this discount.
+**Package discount:** every package booking gets CA$5 off the standard hourly calculation (`PACKAGE_DISCOUNT = 5` in `script.js`); extra time is still CA$70/hr for the 2-person team.
+
+**Loyalty discount:** after a customer books 3 times, every booking from the 4th onward is 5% off (they pay 95%). Apartment becomes CA$128.25; House becomes CA$194.75. The estimator includes a checkbox to preview this discount.
+
+**Notices:** parking is not included for House visits and there are no 1-hour bookings; both notices appear only in the FAQ and are intentionally not repeated elsewhere on the page.
 
 ## Files
 
@@ -48,4 +52,4 @@ Setup and details:
 - The form must be served over http/https (the live GitHub Pages site or a local web server); it does not send when `index.html` is opened directly as a `file://` path.
 - Customer details pass through Web3Forms' servers on the way to the inbox. If you later prefer a different provider, the `fetch()` call in `script.js` can be pointed at Formspree or your own backend.
 
-The brand name "Yane", reviews, and the 2,400+ / 4.9 rating figures are sample marketing content you can replace with your own.
+The brand name "Yane", customer reviews, and other marketing copy are sample content you can replace with your own.

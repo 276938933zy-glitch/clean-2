@@ -8,6 +8,7 @@
   /* ---------- Pricing rules ---------- */
   const RATE_PER_CLEANER = 35;        // CA$ per cleaner per hour
   const CREW_SIZE = 2;                // 2 cleaners on every visit
+  const PACKAGE_DISCOUNT = 5;         // CA$ off every package booking
   const LOYALTY_DISCOUNT = 0.05;      // 5% off from the 4th booking onward
   const PACKAGES = {
     'Apartment Cleaning': { baseHours: 2, maxExtraHours: 4 },
@@ -126,7 +127,7 @@
     const pkg = PACKAGES[packageSelect.value] || PACKAGES['Apartment Cleaning'];
     const extra = Math.min(Number(extraHours.value) || 0, pkg.maxExtraHours);
     const hours = pkg.baseHours + extra;
-    const subtotal = hours * CREW_SIZE * RATE_PER_CLEANER;
+    const subtotal = hours * CREW_SIZE * RATE_PER_CLEANER - PACKAGE_DISCOUNT;
     const discount = loyalty.checked ? subtotal * LOYALTY_DISCOUNT : 0;
     const total = subtotal - discount;
 
