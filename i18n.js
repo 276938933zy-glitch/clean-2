@@ -169,7 +169,6 @@ window.YANY_I18N = {
     'form.errorTitle': 'We couldn\'t send your request',
     'form.errorBody': 'Something went wrong while sending. Please try again in a moment, or call or text <a href="tel:+14379895181">437-989-5181</a> or email <a href="mailto:276938933zy@gmail.com">276938933zy@gmail.com</a>.',
 
-    'footer.about': 'Making everyday life a little lighter, one spotless home at a time. Professionally trained and proud to serve York Region and Toronto.',
     'footer.explore': 'Explore',
     'footer.packagesCol': 'Packages',
     'footer.areas': 'Service Areas',
@@ -360,7 +359,6 @@ window.YANY_I18N = {
     'form.errorTitle': '预约请求发送失败',
     'form.errorBody': '发送时出了点问题，请稍后重试；或直接致电/短信 <a href="tel:+14379895181">437-989-5181</a>，或发邮件至 <a href="mailto:276938933zy@gmail.com">276938933zy@gmail.com</a>。',
 
-    'footer.about': '让日常生活轻松一点，从每一个洁净的家开始。专业培训，用心服务约克区与多伦多。',
     'footer.explore': '快速导航',
     'footer.packagesCol': '清洁套餐',
     'footer.areas': '服务区域',
